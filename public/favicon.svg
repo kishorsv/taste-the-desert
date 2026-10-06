@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Taste the Desert">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF3D77" />
+      <stop offset="1" stop-color="#7E1B3A" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0B0809" />
+  <ellipse cx="24" cy="40" rx="11" ry="15" fill="url(#f)" />
+  <ellipse cx="41" cy="33" rx="9" ry="13" fill="#D81E5B" />
+  <ellipse cx="32" cy="21" rx="7" ry="10" fill="#FF3D77" />
+  <ellipse cx="24" cy="40" rx="4" ry="6" fill="#F4F0E8" opacity="0.25" />
+</svg>

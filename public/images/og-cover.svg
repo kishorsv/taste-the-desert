@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Taste the Desert — A taste born from the wild">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B0809" />
+      <stop offset="0.62" stop-color="#150D0C" />
+      <stop offset="1" stop-color="#2A1712" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="72%" r="46%">
+      <stop offset="0" stop-color="#FF3D77" stop-opacity="0.55" />
+      <stop offset="0.55" stop-color="#7E1B3A" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#0B0809" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fruit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF3D77" />
+      <stop offset="1" stop-color="#7E1B3A" />
+    </linearGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E23A6B" />
+      <stop offset="1" stop-color="#6B122F" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#sky)" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+
+  <!-- dunes -->
+  <path d="M0 470 Q 220 420 430 462 T 880 452 T 1200 478 L1200 630 L0 630 Z" fill="#1B110F" />
+  <path d="M0 530 Q 300 486 620 522 T 1200 540 L1200 630 L0 630 Z" fill="#120B0A" />
+
+  <!-- prickly pear -->
+  <g transform="translate(150 300)">
+    <ellipse cx="70" cy="150" rx="58" ry="86" fill="#0E0A0A" />
+    <ellipse cx="138" cy="96" rx="46" ry="70" fill="#0E0A0A" />
+    <ellipse cx="46" cy="72" rx="42" ry="62" fill="#0E0A0A" />
+    <ellipse cx="100" cy="180" rx="52" ry="34" fill="url(#fruit)" />
+  </g>
+
+  <!-- glass -->
+  <g transform="translate(600 150)">
+    <ellipse cx="0" cy="330" rx="130" ry="22" fill="#000" opacity="0.6" />
+    <path d="M-78 0 L78 0 L64 300 A24 24 0 0 1 40 324 L-40 324 A24 24 0 0 1 -64 300 Z" fill="#F4F0E8" opacity="0.07" />
+    <path d="M-72 0 L72 0 L58 296 A20 20 0 0 1 38 316 L-38 316 A20 20 0 0 1 -58 296 Z" fill="url(#liquid)" />
+    <ellipse cx="0" cy="4" rx="72" ry="14" fill="#FF6E9B" opacity="0.65" />
+    <path d="M-78 0 L78 0" stroke="#F4F0E8" stroke-opacity="0.5" stroke-width="3" />
+    <rect x="-62" y="60" width="10" height="180" rx="5" fill="#F4F0E8" opacity="0.22" />
+    <rect x="40" y="90" width="6" height="140" rx="3" fill="#F4F0E8" opacity="0.14" />
+    <circle cx="90" cy="-6" r="34" fill="#9DB85A" opacity="0.9" />
+    <circle cx="90" cy="-6" r="24" fill="#D7E8A8" opacity="0.85" />
+  </g>
+
+  <text x="600" y="150" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" letter-spacing="14" fill="#C6A982">COLD-PRESSED PRICKLY PEAR</text>
+  <text x="600" y="596" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="76" letter-spacing="-1" fill="#F4F0E8">TASTE THE DESERT</text>
+</svg>
